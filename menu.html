@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SipNChat - Menu</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #fce4ec; /* Light pink background */
+            color: #4a142c; /* Darker pink/maroon for general text */
+        }
+        /* Top Navigation Bar */
+        .top-nav {
+            background-color: #e91e63; /* Bright pink */
+            color: white;
+            padding: 15px 10%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .top-nav .logo {
+            font-size: 24px;
+            font-weight: bold;
+        }
+        .top-nav .nav-links a {
+            color: white;
+            text-decoration: none;
+            margin-left: 15px;
+        }
+
+        /* Menu Header */
+        .menu-header {
+            text-align: center;
+            padding: 40px 10%;
+            background-color: #f8bbd0; /* Lighter pink for header background */
+            margin-bottom: 30px;
+        }
+        .menu-header h1 {
+            font-size: 48px;
+            color: #880e4f; /* Deep pink */
+            margin-bottom: 10px;
+        }
+        .menu-header p {
+            font-size: 20px;
+            color: #ad1457; /* Darker pink */
+        }
+
+        /* Menu Grid */
+        .menu-grid-container {
+            width: 80%;
+            margin: 0 auto 50px auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+        .menu-card {
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            padding: 25px;
+            text-align: center;
+            position: relative;
+            transition: transform 0.2s ease-in-out;
+            display: flex;
+            flex-direction: column;
+        }
+        .menu-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        /* Image Styling */
+        .menu-card img {
+            width: 100%; /* Makes image fill the width of the card */
+            height: auto;
+            max-height: 180px; /* Limits the height of the picture */
+            object-fit: cover; /* Ensures the image covers the area without distortion */
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+
+        .menu-card h3 {
+            font-size: 22px;
+            color: #ad1457; /* Darker pink for item title */
+            margin-top: 0;
+            margin-bottom: 10px;
+        }
+        .menu-card p {
+            font-size: 15px;
+            color: #616161;
+            line-height: 1.5;
+            margin-bottom: 15px;
+            flex-grow: 1; 
+        }
+        .menu-card .price {
+            font-size: 20px;
+            font-weight: bold;
+            color: #e91e63; /* Bright pink for price */
+            margin-top: auto; 
+        }
+
+        /* Tags for Signature and Must Try */
+        .tag {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background-color: #f06292; /* Medium pink */
+            color: white;
+            padding: 5px 10px;
+            border-radius: 5px;
+            font-size: 12px;
+            font-weight: bold;
+        }
+        .tag.must-try {
+            background-color: #e91e63; /* Bright pink for must-try */
+        }
+
+        /* Footer */
+        .footer {
+            background-color: #e91e63; /* Bright pink, same as top nav */
+            color: white;
+            text-align: center;
+            padding: 20px 10%;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="top-nav">
+        <span class="logo">SipNChat</span>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="menu.html" style="font-weight: bold;">Menu</a>
+            <a href="about.html">About</a>
+        </div>
+    </div>
+
+    <div class="menu-header">
+        <h1>Our Matcha Menu</h1>
+        <p>Signature drinks, fruity blends, and matcha must-trys 🍵</p>
+    </div>
+
+    <div class="menu-grid-container">
+        
+        <div class="menu-card">
+            <img src="Matcha Caramel Cloud.jpg" alt="Matcha Caramel Cloud Drink">
+            <h3>Matcha Caramel Cloud</h3>
+            <p>Rich matcha layered with caramel foam and soft whipped cream.</p>
+            <span class="tag">Signature</span>
+            <span class="price">RM13.00</span>
+        </div>
+
+        <div class="menu-card">
+            <img src="Matcga velvet.jpg" alt="Matcha Velvet Creme Drink">
+            <h3>Matcha Velvet Creme</h3>
+            <p>Silky smooth matcha with vanilla creme and velvety foam topping.</p>
+            <span class="tag">Signature</span>
+            <span class="price">RM14.00</span>
+        </div>
+
+        <div class="menu-card">
+            <img src="Matcha Taro.jpg" alt="Matcha Taro Drink">
+            <h3>Matcha Taro</h3>
+            <p>Earthy taro blended with matcha for a creamy, colorful delight.</p>
+            <span class="tag must-try">Must Try</span>
+            <span class="price">RM13.50</span>
+        </div>
+
+        <div class="menu-card">
+            <img src="Matcha Spanish.jpg" alt="Matcha Spanish Latte Drink">
+            <h3>Matcha Spanish Latte</h3>
+            <p>Bold matcha balanced with sweetened condensed milk for a rich finish.</p>
+            <span class="price">RM12.00</span>
+        </div>
+
+        <div class="menu-card">
+            <img src="Matcha Latte.jpg" alt="Matcha Latte Drink">
+            <h3>Matcha Latte</h3>
+            <p>The classic — smooth matcha with warm steamed milk.</p>
+            <span class="price">RM11.00</span>
+        </div>
+
+        <div class="menu-card">
+            <img src="Matcha earl.jpg" alt="Earl Grey Matcha Drink">
+            <h3>Earl Grey Matcha</h3>
+            <p>Floral earl grey tea fused with matcha for a fragrant twist.</p>
+            <span class="price">RM12.50</span>
+        </div>
+
+        <div class="menu-card">
+            <img src="Matcha Strawberry.jpg" alt="Matcha Strawberry Drink">
+            <h3>Matcha Strawberry</h3>
+            <p>Sweet strawberry puree swirled into iced matcha – fruity and fresh.</p>
+            <span class="price">RM13.00</span>
+        </div>
+
+        <div class="menu-card">
+            <img src="Matcha Banana.jpg" alt="Matcha Banana Smoothie">
+            <h3>Matcha Banana</h3>
+            <p>Matcha meets banana smoothie for a naturally sweet combo.</p>
+            <span class="price">RM13.00</span>
+        </div>
+    </div>
+
+    <div class="footer">
+        © 2025 SipNChat Café. All rights reserved.
+    </div>
+
+</body>
+</html>
